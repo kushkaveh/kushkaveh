@@ -1,86 +1,31 @@
-<img align="right" width="290" src="https://media.giphy.com/media/9t9WIiEDUWxiYRWDBz/giphy.gif" alt="works on my machine" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-assets/hero-light.svg">
+  <img alt="Kush Kaveh — Work the whole problem." src="profile-assets/hero-dark.svg" width="100%">
+</picture>
+</p>
 
-### `> whoami`
+**AI Product Engineer & Systems Architect.** I build AI products from retrieval and agent architecture to the interface people actually use. I care about how a system behaves, how it fails, and how it feels.
 
-# hey, i'm Kush.
+[**Website** ↗](https://kushkaveh.com) &nbsp;·&nbsp; [**LinkedIn** ↗](https://linkedin.com/in/kush-kaveh) &nbsp;·&nbsp; [**Email** ↗](mailto:hello@kushkaveh.com)
 
-**Multidisciplinary builder**
-`AI` · `product` · `design` · `systems`
+### Selected work
 
-I like complicated problems, elegant systems, and **building the thing instead of making another deck about the thing.**
+**[BioRAG-Eval ↗](https://github.com/kushkaveh/biorag-eval)** &nbsp; · &nbsp; `AI research`  
+An open evaluation framework for biomedical RAG: BM25 retrieval over PubMedQA and HHEM faithfulness scoring. Results pending.
 
-**Work the whole problem.**
+**[Agent-Skills ↗](https://github.com/kushkaveh/Agent-Skills)** &nbsp; · &nbsp; `Developer tooling`  
+A curated Claude Code setup: 39 skills, 8 review agents and a CLI for installation, updates and context budgets. Built on [ECC](https://github.com/affaan-m/ECC).
 
-<br/>
+**[Balatro Build Lab ↗](https://github.com/kushkaveh/balatro-build-lab)** &nbsp; · &nbsp; `Game design`  
+A native-feeling Balatro mod with a configurable run builder, reusable presets and ten new Jokers.
 
-[![Website](https://img.shields.io/badge/kushkaveh.com-111111?style=flat-square\&logo=safari\&logoColor=white)](https://kushkaveh.com)
-[![LinkedIn](https://img.shields.io/badge/linkedin-111111?style=flat-square\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/kush-kaveh)
-[![Email](https://img.shields.io/badge/say%20hello-111111?style=flat-square\&logo=gmail\&logoColor=white)](mailto:hello@kushkaveh.com)
+### Working stack
 
-<br clear="right"/>
+`Python` · `TypeScript` · `React / Next.js` · `Node.js` · `PostgreSQL` · `PyTorch` · `Docker` · `Figma`
 
 ---
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2400&pause=900&color=6E7681&center=true&vCenter=true&width=700&lines=AI+systems+%C3%97+product+%C3%97+design;build+the+alternative.;signal+%3E+noise;no+AI+theater.;sometimes+it+even+works+on+my+machine." alt="Typing SVG" />
-
-</div>
-
-### the toolbox
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,ts,nextjs,react,nodejs,postgres,supabase,docker,aws,figma,git&theme=dark&perline=12" />
-    <img src="https://skillicons.dev/icons?i=python,pytorch,ts,nextjs,react,nodejs,postgres,supabase,docker,aws,figma,git&theme=light&perline=12" alt="Tech stack" />
-  </picture>
-</p>
-
-<div align="center">
-
-`LLMs` · `RAG` · `Agents` · `Retrieval` · `Evals` · `Automation` · `Design Systems`
-
-</div>
-
-<br/>
-
-### current operating system
-
-```text
-┌─ kush@github
-│
-├─ building     intelligent products + systems
-├─ thinking     AI × design × engineering × business
-├─ optimizing   signal > noise
-├─ side quests  guitars · jazz · visual experiments
-│
-└─ status       learning...
-```
-
-### a few things I believe
-
-> **Taste gets more valuable when execution gets cheaper.**
-
-> **If a workflow is broken, automating it just breaks it faster.**
-
-> **Don't just call bullshit. Build the alternative.**
-
-<br/>
-
-<div align="center">
-
-### contributions, but make it a game
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kushkaveh/kushkaveh/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kushkaveh/kushkaveh/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake" src="https://raw.githubusercontent.com/kushkaveh/kushkaveh/output/github-contribution-grid-snake.svg" />
-</picture>
-
-<br/>
-
-<sub>
-see clearly · think deeply · build all the way through
-</sub>
-
-</div>
+**Taste gets more valuable when execution gets cheaper.**  
+<sub>Off the clock: guitars, jazz and visual experiments.</sub>
