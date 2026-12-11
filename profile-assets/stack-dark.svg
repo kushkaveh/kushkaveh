@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="560" viewBox="0 0 1000 560" fill="none">
+    <text x="40" y="52" font-family="Inter, Arial, sans-serif" font-size="30" font-weight="800" fill="#E5E7EB">Technical stack snapshot</text>
+    <text x="40" y="83" font-family="Inter, Arial, sans-serif" font-size="15" fill="#94A3B8">A practical breakdown of where most shipped work lives.</text>
+    <circle cx="220" cy="255" r="140" fill="#1F2937" opacity="0.22"/>
+    <circle cx="220" cy="255" r="82" fill="transparent"/>
+    <path d="M 220.00 115.00 A 140 140 0 0 1 338.21 330.02 L 289.23 298.94 A 82 82 0 0 0 220.00 173.00 Z" fill="#8EE3D6"/><path d="M 338.21 330.02 A 140 140 0 0 1 152.55 377.68 L 180.50 326.86 A 82 82 0 0 0 289.23 298.94 Z" fill="#54C6B7"/><path d="M 152.55 377.68 A 140 140 0 0 1 80.28 246.21 L 138.16 249.85 A 82 82 0 0 0 180.50 326.86 Z" fill="#2E9F8F"/><path d="M 80.28 246.21 A 140 140 0 0 1 137.71 141.74 L 171.80 188.66 A 82 82 0 0 0 138.16 249.85 Z" fill="#A8D7AE"/><path d="M 137.71 141.74 A 140 140 0 0 1 220.00 115.00 L 220.00 173.00 A 82 82 0 0 0 171.80 188.66 Z" fill="#E0BF7A"/>
+    <text x="220" y="245" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="19" font-weight="700" fill="#E5E7EB">Kush Kaveh</text>
+    <text x="220" y="273" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">AI × systems × product</text>
+    <text x="220" y="296" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8">production-focused builder</text>
+    <g transform="translate(460,110)">
+                <circle cx="10" cy="15" r="8" fill="#8EE3D6" />
+                <text x="32" y="13" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#E5E7EB">AI Systems &amp; LLM Engineering</text>
+                <text x="32" y="38" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">RAG · Agents · Evals · Guardrails</text>
+                <text x="455" y="18" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#E5E7EB">34%</text>
+            </g><g transform="translate(460,188)">
+                <circle cx="10" cy="15" r="8" fill="#54C6B7" />
+                <text x="32" y="13" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#E5E7EB">Backend &amp; Data Infrastructure</text>
+                <text x="32" y="38" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Python · Node.js · PostgreSQL · Redis</text>
+                <text x="455" y="18" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#E5E7EB">24%</text>
+            </g><g transform="translate(460,266)">
+                <circle cx="10" cy="15" r="8" fill="#2E9F8F" />
+                <text x="32" y="13" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#E5E7EB">Product Frontend</text>
+                <text x="32" y="38" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">React · Next.js · Astro · shadcn/ui</text>
+                <text x="455" y="18" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#E5E7EB">18%</text>
+            </g><g transform="translate(460,344)">
+                <circle cx="10" cy="15" r="8" fill="#A8D7AE" />
+                <text x="32" y="13" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#E5E7EB">Design &amp; UX Systems</text>
+                <text x="32" y="38" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Figma · Design Systems · Trust UX</text>
+                <text x="455" y="18" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#E5E7EB">14%</text>
+            </g><g transform="translate(460,422)">
+                <circle cx="10" cy="15" r="8" fill="#E0BF7A" />
+                <text x="32" y="13" font-family="Inter, Arial, sans-serif" font-size="20" font-weight="700" fill="#E5E7EB">Testing, Tooling &amp; Delivery</text>
+                <text x="32" y="38" font-family="Inter, Arial, sans-serif" font-size="14" fill="#94A3B8">Automation · GitHub · Sentry · QA</text>
+                <text x="455" y="18" text-anchor="end" font-family="Inter, Arial, sans-serif" font-size="26" font-weight="800" fill="#E5E7EB">10%</text>
+            </g>
+    <text x="40" y="520" font-family="Inter, Arial, sans-serif" font-size="13" fill="#94A3B8">This is a compact map of where the work is concentrated, not a claim of exact proficiency percentages.</text>
+</svg>
